@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thomas Pledge — Senior DevOps Engineer</title>
-<meta name="description" content="Thomas Pledge — Senior DevOps Engineer in Memphis, Tennessee. Google Cloud, AWS, Kubernetes, Terraform and CI/CD.">
+<meta name="description" content="Thomas Pledge, Senior DevOps Engineer in Memphis, Tennessee: Google Cloud, AWS, Kubernetes, Terraform and CI/CD.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M18 2l14 8v16l-14 8-14-8V10z' fill='%230F151C' stroke='%234ADE80' stroke-width='2'/%3E%3Ctext x='18' y='22.5' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='%23E6EDF3'%3ETP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
@@ -12,43 +13,55 @@
 :root{--accent:#4ADE80}
 html{scroll-behavior:smooth}
 body{margin:0;background:#0A0E13}
+.cmd{min-height:34px;padding:0 11px;border-radius:6px;border:1px solid #2A3644;background:transparent;color:#9AA7B4;font-family:'JetBrains Mono',monospace;font-size:12px}
+.cmd:hover{color:#E6EDF3;border-color:#3A4858}
+.cmd[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#06210F}
+.cmd:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a{color:#C9D4DF;text-decoration:none}a:hover{color:#FFFFFF}
+li::marker{color:#4B5A69}
+button{font:inherit;cursor:pointer}
 @keyframes blink{50%{opacity:0}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.55)}70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 currentColor}80%,100%{box-shadow:0 0 0 7px transparent}}
 .cursor{animation:blink 1.1s steps(1) infinite}
 .live{animation:pulse 2s infinite}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.cursor,.live{animation:none}}
 </style>
 </head>
 <body>
-<div style="min-height: 100vh; background: #0A0E13; color: #E6EDF3; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.6; background-image: linear-gradient(#111821 1px, transparent 1px), linear-gradient(90deg, #111821 1px, transparent 1px); background-size: 48px 48px">
+<div style="min-height: 100vh; background: #0A0E13; color: #E6EDF3; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
 <!-- NAV -->
-<header style="border-bottom: 1px solid #1F2A36; background: rgba(10,14,19,0.92)">
-<nav aria-label="Primary" style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 15px; color: #E6EDF3"><span style="color: var(--accent)">~/</span>thomas-pledge<span class="cursor" style="color: var(--accent)">_</span></a>
+<header style="border-bottom: 1px solid #1F2A36; background: #0A0E13">
+<nav aria-label="Primary" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" aria-label="Thomas Pledge, home" style="display: flex; align-items: center; gap: 12px; color: #E6EDF3">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 2l14 8v16l-14 8-14-8V10z" fill="#0F151C" style="stroke: var(--accent)" stroke-width="1.5"></path><text x="18" y="22.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#E6EDF3">TP</text></svg>
+<span style="font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 15px">thomas-pledge<span style="color: #7D8A97">.dev</span></span>
+</a>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
-<a href="#about">about</a>
-<a href="#impact">impact</a>
-<a href="#stack">stack</a>
-<a href="#experience">experience</a>
-<a href="#education">education</a>
-<a href="#contact">contact</a>
+<a href="#about">./about</a>
+<a href="#impact">./impact</a>
+<a href="#stack">./stack</a>
+<a href="#experience">./experience</a>
+<a href="#education">./education</a>
+<a href="#contact">./contact</a>
 </div>
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; border: 1px solid #1F2A36; border-radius: 999px; padding: 6px 12px; background: #0F151C"><span class="live" style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent)"></span>uptime 99.99%+</div>
+<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; border: 1px solid #1F2A36; border-radius: 999px; padding: 6px 12px; background: #0F151C"><span class="live" style="width: 8px; height: 8px; border-radius: 50%; color: var(--accent); background: var(--accent)"></span>uptime 99.99%+</div>
 </nav>
 </header>
 
 <!-- HERO -->
-<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 72px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<section id="top" style="background-color: #0A0E13; background-image: linear-gradient(#111821 1px, transparent 1px), linear-gradient(90deg, #111821 1px, transparent 1px); background-size: 48px 48px; border-bottom: 1px solid #1F2A36">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 72px">
+<div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0">
-<div style="display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; border: 1px solid #1F2A36; border-radius: 6px; padding: 6px 12px; background: #0F151C">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
-Memphis, Tennessee
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px">
+<span style="border: 1px solid #243140; background: #0F151C; border-radius: 6px; padding: 4px 10px; color: #9AA7B4"><span style="color: #38BDF8">location</span>=memphis-tn</span>
+<span style="border: 1px solid #243140; background: #0F151C; border-radius: 6px; padding: 4px 10px; color: #9AA7B4"><span style="color: #38BDF8">cloud</span>=gcp,aws</span>
+<span style="border: 1px solid #243140; background: #0F151C; border-radius: 6px; padding: 4px 10px; color: #9AA7B4"><span style="color: #38BDF8">tier</span>=senior</span>
 </div>
-<h1 style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 84px); line-height: 1.02; letter-spacing: -0.03em; margin: 24px 0 12px">Thomas Pledge</h1>
-<p style="font-family: 'JetBrains Mono', monospace; font-size: clamp(18px, 2.2vw, 22px); color: var(--accent); margin: 0 0 24px">&gt; Senior DevOps Engineer</p>
-<p style="font-size: 18px; color: #9AA7B4; max-width: 560px; margin: 0 0 36px">15 years in software engineering, 8+ in DevOps and cloud infrastructure. I build GKE platforms and GitLab CI/CD pipelines for systems serving 8,000+ AutoZone stores, and I've led workloads through two data center exits — onto Google Cloud and AWS.</p>
+<h1 style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 84px); line-height: 1.02; letter-spacing: -0.03em; margin: 28px 0 14px">Thomas Pledge</h1>
+<p style="font-family: 'JetBrains Mono', monospace; font-size: clamp(18px, 2.2vw, 22px); color: var(--accent); margin: 0 0 24px">&gt; Senior DevOps Engineer<span class="cursor">_</span></p>
+<p style="font-size: 18px; color: #9AA7B4; max-width: 560px; margin: 0 0 36px">I build the cloud platforms behind 8,000+ AutoZone stores — GKE clusters, Terraform-managed infrastructure and GitLab CI/CD with ArgoCD GitOps — and I've led workloads through two data center exits, onto Google Cloud and AWS.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 8px; background: var(--accent); color: #06210F; font-weight: 600; font-size: 15px">Get in touch
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
@@ -56,19 +69,32 @@ Memphis, Tennessee
 </div>
 </div>
 
-<!-- terminal -->
-<div style="flex: 1 1 460px; min-width: 0; background: #0D1218; border: 1px solid #1F2A36; border-radius: 12px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); overflow: hidden">
+<!-- interactive terminal -->
+<div style="flex: 1 1 480px; min-width: 0; background: #0D1218; border: 1px solid #1F2A36; border-radius: 12px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); overflow: hidden">
 <div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #1F2A36; background: #111821">
 <span style="width: 12px; height: 12px; border-radius: 50%; background: #F87171"></span>
 <span style="width: 12px; height: 12px; border-radius: 50%; background: #FBBF24"></span>
 <span style="width: 12px; height: 12px; border-radius: 50%; background: #4ADE80"></span>
 <span style="margin-left: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">thomas@memphis: ~</span>
 </div>
-<div style="padding: 22px 22px 26px; font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.75; overflow-x: auto">
+<div role="group" aria-label="Run a command" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px">
+<button type="button" class="cmd" data-cmd="whoami" aria-pressed="true">whoami</button>
+<button type="button" class="cmd" data-cmd="roles" aria-pressed="false">kubectl get roles</button>
+<button type="button" class="cmd" data-cmd="plan" aria-pressed="false">terraform plan</button>
+<button type="button" class="cmd" data-cmd="stack" aria-pressed="false">cat stack.yaml</button>
+</div>
+<div style="padding: 20px 22px 24px; min-height: 270px; font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.8; overflow-x: auto">
+<div data-panel="whoami">
 <div><span style="color: var(--accent)">$</span> whoami</div>
-<div style="color: #9AA7B4; margin-bottom: 12px">Thomas Pledge — Senior DevOps Engineer</div>
+<div style="color: #9AA7B4; margin-bottom: 10px">thomas-pledge</div>
+<div><span style="color: var(--accent)">$</span> cat /etc/role</div>
+<div style="color: #9AA7B4; margin-bottom: 10px">Senior DevOps Engineer · Memphis, Tennessee</div>
+<div><span style="color: var(--accent)">$</span> uptime</div>
+<div style="color: #9AA7B4">15 years software engineering · 8+ years DevOps &amp; cloud</div>
+</div>
+<div data-panel="roles" hidden>
 <div><span style="color: var(--accent)">$</span> kubectl get roles -n career</div>
-<div style="display: grid; grid-template-columns: minmax(220px, 1.6fr) minmax(90px, 0.7fr) minmax(70px, 0.6fr); column-gap: 12px; min-width: 400px; margin-bottom: 12px">
+<div style="display: grid; grid-template-columns: minmax(220px, 1.6fr) minmax(90px, 0.7fr) minmax(70px, 0.6fr); column-gap: 12px; min-width: 400px">
 <span style="color: #7D8A97">NAME</span><span style="color: #7D8A97">STATUS</span><span style="color: #7D8A97">AGE</span>
 <span>autozone/sr-system-eng</span><span style="color: var(--accent)">Running</span><span style="color: #9AA7B4">2023–</span>
 <span>tyler/devops-aws</span><span style="color: #9AA7B4">Completed</span><span style="color: #9AA7B4">2024–25</span>
@@ -76,68 +102,101 @@ Memphis, Tennessee
 <span>tyler/devops-aws</span><span style="color: #9AA7B4">Completed</span><span style="color: #9AA7B4">2017–19</span>
 <span>thyssenkrupp/software-eng</span><span style="color: #9AA7B4">Completed</span><span style="color: #9AA7B4">2011–18</span>
 </div>
-<div><span style="color: var(--accent)">$</span> terraform plan -target=career</div>
-<div style="color: #9AA7B4">Plan: <span style="color: var(--accent)">15 years</span> to add, 0 to change, <span style="color: #38BDF8">0 to destroy</span>.</div>
-<div style="margin-top: 12px"><span style="color: var(--accent)">$</span> <span class="cursor" style="display: inline-block; width: 9px; height: 16px; vertical-align: -3px; background: #E6EDF3"></span></div>
+</div>
+<div data-panel="plan" hidden>
+<div><span style="color: var(--accent)">$</span> terraform plan -target=module.career</div>
+<div style="color: #7D8A97; white-space: pre">  # module.career will be created</div>
+<div style="white-space: pre"><span style="color: var(--accent)">  +</span> software_engineering = <span style="color: #FBBF24">"15 years"</span></div>
+<div style="white-space: pre"><span style="color: var(--accent)">  +</span> devops_cloud         = <span style="color: #FBBF24">"8+ years"</span></div>
+<div style="white-space: pre"><span style="color: var(--accent)">  +</span> data_center_exits    = [<span style="color: #FBBF24">"AutoZone → GCP"</span>, <span style="color: #FBBF24">"Tyler → AWS"</span>]</div>
+<div style="white-space: pre; margin-bottom: 10px"><span style="color: var(--accent)">  +</span> degree               = <span style="color: #FBBF24">"M.S. CS, Georgia Tech"</span></div>
+<div style="color: #9AA7B4">Plan: <span style="color: var(--accent)">4 to add</span>, 0 to change, <span style="color: #38BDF8">0 to destroy</span>.</div>
+</div>
+<div data-panel="stack" hidden>
+<div><span style="color: var(--accent)">$</span> cat stack.yaml</div>
+<div style="white-space: pre"><span style="color: #38BDF8">cloud:</span>          [gcp, aws]</div>
+<div style="white-space: pre"><span style="color: #38BDF8">iac:</span>            [terraform, ansible, puppet]</div>
+<div style="white-space: pre"><span style="color: #38BDF8">containers:</span>     [docker, kubernetes, helm]</div>
+<div style="white-space: pre"><span style="color: #38BDF8">ci_cd:</span>          [gitlab-ci, jenkins, argocd]</div>
+<div style="white-space: pre"><span style="color: #38BDF8">observability:</span>  [dynatrace, splunk, prometheus, grafana, elk]</div>
+<div style="white-space: pre"><span style="color: #38BDF8">languages:</span>      [python, bash, groovy, c++, sql]</div>
+</div>
+<div style="margin-top: 10px"><span style="color: var(--accent)">$</span> <span class="cursor" style="display: inline-block; width: 9px; height: 16px; vertical-align: -3px; background: #E6EDF3"></span></div>
 </div>
 </div>
-</section>
+</div>
 
-<!-- STATS STRIP -->
-<section aria-label="Key numbers" style="border-top: 1px solid #1F2A36; border-bottom: 1px solid #1F2A36; background: #0D1218">
-<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">15 yrs</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; text-transform: uppercase; letter-spacing: 0.08em">software engineering</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">8+ yrs</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; text-transform: uppercase; letter-spacing: 0.08em">DevOps &amp; cloud infrastructure</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">8,031</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; text-transform: uppercase; letter-spacing: 0.08em">stores served by apps I automate</div></div>
-<div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1; color: var(--accent)">99.99%+</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; text-transform: uppercase; letter-spacing: 0.08em">production availability</div></div>
+<!-- dashboard row -->
+<div style="margin-top: 64px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 12px"><span>dashboard / career-overview</span><span>range: 2011 → now</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 10px; overflow: hidden"><div style="padding: 8px 14px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">software_engineering</div><div style="padding: 14px 16px 16px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">15 <span style="font-size: 18px; color: #9AA7B4">yrs</span></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 10px; overflow: hidden"><div style="padding: 8px 14px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">devops_and_cloud</div><div style="padding: 14px 16px 16px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">8+ <span style="font-size: 18px; color: #9AA7B4">yrs</span></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 10px; overflow: hidden"><div style="padding: 8px 14px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">stores_served</div><div style="padding: 14px 16px 16px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">8,031</div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 10px; overflow: hidden"><div style="padding: 8px 14px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">prod_availability</div><div style="padding: 14px 16px 16px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1; color: var(--accent)">99.99%+</div></div>
+</div>
+</div>
 </div>
 </section>
 
 <!-- ABOUT -->
-<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 40px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
-<div style="flex: 0 1 280px; min-width: 0">
-<div style="width: 100%; max-width: 280px; aspect-ratio: 1 / 1; border-radius: 12px; border: 1px dashed #2A3644; background: #111821; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97">Headshot<!-- Replace this box with: <img src="headshot.jpg" alt="Thomas Pledge" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px"> --></div>
-</div>
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 40px">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97"><span style="color: var(--accent)">01</span><span>/about</span><span style="flex: 1; height: 1px; background: #1F2A36"></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; margin-top: 20px; align-items: flex-start">
 <div style="flex: 999 1 520px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.06em">## 01 · about</div>
-<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 24px">Infrastructure as code, reliability as a habit.</h2>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 24px">Infrastructure as code, reliability as a habit.</h2>
 <p style="font-size: 17px; color: #B5C1CC; margin: 0 0 18px">I'm a Senior DevOps Engineer specializing in Google Cloud, AWS, Kubernetes, Terraform and CI/CD. At AutoZone I build GKE infrastructure and GitLab CI/CD pipelines for systems serving 8,000+ stores, supporting the company's full move to Google Cloud.</p>
-<p style="font-size: 17px; color: #B5C1CC; margin: 0 0 28px">Before that I moved Tyler Technologies workloads to AWS during its 2024 data center exit, and spent seven years at ThyssenKrupp Elevator on embedded C++ controller software and release engineering. I hold an M.S. in Computer Science from Georgia Tech.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">GCP · GKE</span>
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">AWS</span>
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">Kubernetes</span>
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">Terraform</span>
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">GitLab CI/CD</span>
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">ArgoCD GitOps</span>
-<span style="border: 1px solid #1F2A36; background: #0F151C; border-radius: 6px; padding: 6px 12px; color: #C9D4DF">SRE</span>
+<p style="font-size: 17px; color: #B5C1CC; margin: 0 0 32px">Before that I moved Tyler Technologies workloads to AWS during its 2024 data center exit, and spent seven years at ThyssenKrupp Elevator on embedded C++ controller software and release engineering. I hold an M.S. in Computer Science from Georgia Tech.</p>
+<div style="border: 1px solid #1F2A36; border-radius: 12px; background: #0F151C; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 12px 18px; border-bottom: 1px solid #1F2A36"><span style="flex: 0 0 120px; color: #7D8A97">current</span><span style="flex: 1 1 260px; color: #E6EDF3">AutoZone · Senior System Engineer (DevOps)</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 12px 18px; border-bottom: 1px solid #1F2A36"><span style="flex: 0 0 120px; color: #7D8A97">based_in</span><span style="flex: 1 1 260px; color: #E6EDF3">Memphis, Tennessee · Hybrid</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 12px 18px; border-bottom: 1px solid #1F2A36"><span style="flex: 0 0 120px; color: #7D8A97">focus</span><span style="flex: 1 1 260px; color: #E6EDF3">GCP · AWS · Kubernetes · Terraform · CI/CD · SRE</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 12px 18px"><span style="flex: 0 0 120px; color: #7D8A97">education</span><span style="flex: 1 1 260px; color: #E6EDF3">M.S. CS, Georgia Tech · B.S. CompE, U of Memphis</span></div>
+</div>
+</div>
+
+<!-- GitOps flow -->
+<div style="flex: 1 1 380px; min-width: 0; background: #0D1218; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 24px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>pipeline.yaml</span><span style="color: var(--accent)">● healthy</span></div>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 18px">How I ship to production</h3>
+<div style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; height: 36px; border-radius: 8px; border: 1px solid #2A3644; background: #131B24; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">01</span><div><div style="font-weight: 600; font-size: 15px">git push</div><div style="font-size: 13px; color: #9AA7B4">Code and infrastructure live in Git</div></div></div>
+<div aria-hidden="true" style="width: 2px; height: 16px; margin: 4px 0 4px 17px; background: #2A3644"></div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; height: 36px; border-radius: 8px; border: 1px solid #2A3644; background: #131B24; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">02</span><div><div style="font-weight: 600; font-size: 15px">GitLab CI/CD</div><div style="font-size: 13px; color: #9AA7B4">Build, test and package Docker images</div></div></div>
+<div aria-hidden="true" style="width: 2px; height: 16px; margin: 4px 0 4px 17px; background: #2A3644"></div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; height: 36px; border-radius: 8px; border: 1px solid #2A3644; background: #131B24; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">03</span><div><div style="font-weight: 600; font-size: 15px">Helm</div><div style="font-size: 13px; color: #9AA7B4">Versioned charts for every release</div></div></div>
+<div aria-hidden="true" style="width: 2px; height: 16px; margin: 4px 0 4px 17px; background: #2A3644"></div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; height: 36px; border-radius: 8px; border: 1px solid #2A3644; background: #131B24; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">04</span><div><div style="font-weight: 600; font-size: 15px">ArgoCD</div><div style="font-size: 13px; color: #9AA7B4">GitOps sync into the cluster</div></div></div>
+<div aria-hidden="true" style="width: 2px; height: 16px; margin: 4px 0 4px 17px; background: #2A3644"></div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; height: 36px; border-radius: 8px; border: 1px solid var(--accent); background: #131B24; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent)">05</span><div><div style="font-weight: 600; font-size: 15px">GKE on Google Cloud</div><div style="font-size: 13px; color: #9AA7B4">Kubernetes, provisioned with Terraform</div></div></div>
+<div aria-hidden="true" style="width: 2px; height: 16px; margin: 4px 0 4px 17px; background: #2A3644"></div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; height: 36px; border-radius: 8px; border: 1px solid #38BDF8; background: #131B24; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8">06</span><div><div style="font-weight: 600; font-size: 15px">Observe</div><div style="font-size: 13px; color: #9AA7B4">Dynatrace · Splunk · Prometheus/Grafana · SLOs</div></div></div>
 </div>
 </div>
 </section>
 
 <!-- IMPACT -->
 <section id="impact" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.06em">## 02 · impact</div>
-<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 36px">Metrics from production.</h2>
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97"><span style="color: var(--accent)">02</span><span>/impact</span><span style="flex: 1; height: 1px; background: #1F2A36"></span></div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 20px 0 36px">Metrics from production.</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">containers_running_in</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">6,863</div><div style="font-size: 14px; color: #9AA7B4">U.S. stores running my containerized store-support services on Kubernetes</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">store_openings_fy2026</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">374</div><div style="font-size: 14px; color: #9AA7B4">A record year of store openings, readied with Ansible automation</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">dev_hours_saved</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">~10 h</div><div style="font-size: 14px; color: #9AA7B4">Saved per feature by the Jenkins CI/CD platform I built</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">provisioning_time</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">4–6 wk → 0</div><div style="font-size: 14px; color: #9AA7B4">Manual provisioning replaced with Pivotal Cloud Foundry self-service</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">client_flips_to_aws</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">415</div><div style="font-size: 14px; color: #9AA7B4">Signed on-prem-to-SaaS flips in the year I migrated Tyler clients to AWS</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">log_volume</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">TB-scale</div><div style="font-size: 14px; color: #9AA7B4">Elastic Stack logging, scaled from proof of concept</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">pos_rollout_fy2020</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">~6,000</div><div style="font-size: 14px; color: #9AA7B4">Stores in the touch-screen POS rollout I automated releases for</div></div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">connected_units</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin: 6px 0 4px">180,000</div><div style="font-size: 14px; color: #9AA7B4">Elevator units targeted by the MAX controller releases I prepared</div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">containers_running_in</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">6,863</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">U.S. stores running my containerized store-support services on Kubernetes</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">store_openings_fy2026</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">374</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">A record year of store openings, readied with Ansible automation</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">dev_hours_saved</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">~10 h</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">Saved per feature by the Jenkins CI/CD platform I built</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">provisioning_time</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">Self-serve</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">Replaced 4–6 week manual provisioning with Pivotal Cloud Foundry</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">client_flips_to_aws</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">415</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">Signed on-prem-to-SaaS flips in the year I migrated Tyler clients to AWS</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">log_volume</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">TB-scale</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">Elastic Stack logging, scaled from proof of concept</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">pos_rollout_fy2020</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">~6,000</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">Stores in the touch-screen POS rollout I automated releases for</div></div></div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden"><div style="padding: 9px 16px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">connected_units</div><div style="padding: 16px 18px 20px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; line-height: 1.2">180,000</div><div style="font-size: 14px; color: #9AA7B4; margin-top: 4px">Elevator units targeted by the MAX controller releases I prepared</div></div></div>
 </div>
 </section>
 
 <!-- STACK -->
 <section id="stack" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.06em">## 03 · stack</div>
-<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 36px">Modules in the toolchain.</h2>
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97"><span style="color: var(--accent)">03</span><span>/stack</span><span style="flex: 1; height: 1px; background: #1F2A36"></span></div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 20px 0 36px">Modules in the toolchain.</h2>
 <div style="column-width: 330px; column-gap: 16px">
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"cloud_iac"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"cloud_iac"</span></span><span>17 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Cloud &amp; Infrastructure as Code</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">GCP: GKE</span>
@@ -159,8 +218,8 @@ Memphis, Tennessee
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">VMware</span>
 </div>
 </div>
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"containers_cicd"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"containers_cicd"</span></span><span>9 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Containers &amp; CI/CD</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Docker</span>
@@ -174,8 +233,8 @@ Memphis, Tennessee
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Git</span>
 </div>
 </div>
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"observability_sre"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"observability_sre"</span></span><span>11 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Observability &amp; SRE</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Dynatrace</span>
@@ -191,8 +250,8 @@ Memphis, Tennessee
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Root-cause analysis</span>
 </div>
 </div>
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"languages_os"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"languages_os"</span></span><span>7 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Languages &amp; OS</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Python</span>
@@ -204,8 +263,8 @@ Memphis, Tennessee
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Linux</span>
 </div>
 </div>
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"middleware_db"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"middleware_db"</span></span><span>5 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Middleware &amp; Databases</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Tomcat</span>
@@ -215,8 +274,8 @@ Memphis, Tennessee
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">MySQL</span>
 </div>
 </div>
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"network_security"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"network_security"</span></span><span>8 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Networking &amp; Security</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">TCP/IP</span>
@@ -229,8 +288,8 @@ Memphis, Tennessee
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">SAML SSO</span>
 </div>
 </div>
-<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 22px 22px 24px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97; margin-bottom: 4px">module <span style="color: #38BDF8">"collaboration"</span></div>
+<div style="break-inside: avoid; margin: 0 0 16px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px 22px 22px">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 4px"><span>module <span style="color: #38BDF8">"collaboration"</span></span><span>3 resources</span></div>
 <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 16px">Collaboration</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C9D4DF; background: #131B24; border: 1px solid #243140; border-radius: 6px; padding: 4px 10px">Jira</span>
@@ -244,47 +303,30 @@ Memphis, Tennessee
 
 <!-- EXPERIENCE -->
 <section id="experience" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.06em">## 04 · experience</div>
-<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 32px">Deployment history.</h2>
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97"><span style="color: var(--accent)">04</span><span>/experience</span><span style="flex: 1; height: 1px; background: #1F2A36"></span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 20px 0 40px">
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 0">Deployment history.</h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4"><span style="color: var(--accent)">1 running</span> · 4 completed · 2011 → now</span>
+</div>
 
-<!-- career pipeline -->
-<div aria-label="Career pipeline" style="background: #0D1218; border: 1px solid #1F2A36; border-radius: 12px; padding: 20px; margin-bottom: 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97; margin-bottom: 16px"><span>pipeline #career · main</span><span style="color: var(--accent)">● 3 passed · 1 running</span></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
-<div style="border: 1px solid #1F2A36; border-top: 3px solid var(--accent); border-radius: 8px; padding: 14px 16px; background: #0F151C">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="7"></circle><path d="M5 8.2l2 2 4-4.2"></path></svg>build · 2011</div>
-<div style="font-size: 14px; color: #B5C1CC; margin-top: 6px">ThyssenKrupp Elevator — embedded C++, build &amp; release ownership</div>
-</div>
-<div style="border: 1px solid #1F2A36; border-top: 3px solid var(--accent); border-radius: 8px; padding: 14px 16px; background: #0F151C">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="7"></circle><path d="M5 8.2l2 2 4-4.2"></path></svg>ship · 2017</div>
-<div style="font-size: 14px; color: #B5C1CC; margin-top: 6px">Tyler Technologies — early AWS hosting for a SaaS app</div>
-</div>
-<div style="border: 1px solid #1F2A36; border-top: 3px solid var(--accent); border-radius: 8px; padding: 14px 16px; background: #0F151C">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="7"></circle><path d="M5 8.2l2 2 4-4.2"></path></svg>scale · 2018</div>
-<div style="font-size: 14px; color: #B5C1CC; margin-top: 6px">AutoZone — Jenkins, PCF and ELK for thousands of stores</div>
-</div>
-<div style="border: 1px solid #1F2A36; border-top: 3px solid #38BDF8; border-radius: 8px; padding: 14px 16px; background: #0F151C">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #38BDF8"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke-dasharray="3 2.5"></circle><circle cx="8" cy="8" r="2" fill="currentColor"></circle></svg>operate · 2023 →</div>
-<div style="font-size: 14px; color: #B5C1CC; margin-top: 6px">AutoZone — GKE, GitLab CI/CD and ArgoCD on Google Cloud</div>
-</div>
-</div>
-</div>
+<div style="position: relative; padding-left: 40px">
+<div aria-hidden="true" style="position: absolute; left: 7px; top: 10px; bottom: 10px; width: 2px; background: #1F2A36"></div>
 
 <!-- AutoZone -->
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin: 0 0 16px">
-<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0">AutoZone</h3>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">Memphis, Tennessee</span>
+<div style="position: relative; margin-bottom: 16px">
+<span aria-hidden="true" style="position: absolute; left: -40px; top: 6px; width: 16px; height: 16px; border-radius: 4px; background: #0A0E13; border: 2px solid #38BDF8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8">namespace/autozone</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0">AutoZone</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">Memphis, Tennessee · 2018 — present</span></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px">
-<article style="display: flex; flex-wrap: wrap; gap: 20px 32px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="flex: 1 1 200px; max-width: 240px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; display: flex; flex-direction: column; gap: 8px">
-<span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; color: var(--accent); border: 1px solid rgba(74,222,128,0.35); background: rgba(74,222,128,0.08); border-radius: 999px; padding: 3px 12px"><span class="live" style="width: 7px; height: 7px; border-radius: 50%; background: var(--accent)"></span>Running</span>
-<span>Oct 2023 — Present</span>
-<span>Hybrid</span>
+<article style="position: relative; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px 26px 26px">
+<span class="live" aria-hidden="true" style="position: absolute; left: -38px; top: 30px; width: 12px; height: 12px; border-radius: 50%; color: var(--accent); background: var(--accent)"></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
+<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0">Senior System Engineer (DevOps)</h4>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 12px">Running</span>
 </div>
-<div style="flex: 999 1 480px; min-width: 0">
-<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 12px">Senior System Engineer (DevOps)</h4>
-<ul style="margin: 0; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; margin: 4px 0 14px">Oct 2023 — Present · Hybrid</div>
+<ul style="margin: 0 0 18px; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
 <li>Migrated store-system workloads to Google Cloud during AutoZone's sub-3-year legacy data center exit.</li>
 <li>Provision GCP infrastructure with Terraform, automating environments for applications serving 8,031 stores.</li>
 <li>Build GitLab CI/CD pipelines with Helm and ArgoCD GitOps deployments to GKE clusters.</li>
@@ -293,16 +335,18 @@ Memphis, Tennessee
 <li>Automate Ansible configuration to ready systems for a record 374 FY2026 store openings.</li>
 <li>Lead incident response and root-cause analysis; mentor engineers on CI/CD and Kubernetes.</li>
 </ul>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">
+<span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">GCP</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">GKE</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Terraform</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">GitLab CI/CD</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Helm</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">ArgoCD</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Docker</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Ansible</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Dynatrace</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Splunk</span>
 </div>
 </article>
-<article style="display: flex; flex-wrap: wrap; gap: 20px 32px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="flex: 1 1 200px; max-width: 240px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; display: flex; flex-direction: column; gap: 8px">
-<span style="align-self: flex-start; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 3px 12px">Completed</span>
-<span>Sep 2018 — Oct 2023</span>
+<article style="position: relative; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px 26px 26px">
+<span aria-hidden="true" style="position: absolute; left: -38px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #0A0E13; border: 2px solid #4B5A69; box-sizing: border-box"></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
+<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0">System Engineer (DevOps &amp; Store Systems)</h4>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 2px 12px">Completed</span>
 </div>
-<div style="flex: 999 1 480px; min-width: 0">
-<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 12px">System Engineer (DevOps &amp; Store Systems)</h4>
-<ul style="margin: 0; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; margin: 4px 0 14px">Sep 2018 — Oct 2023</div>
+<ul style="margin: 0 0 18px; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
 <li>Onboarded apps to Pivotal Cloud Foundry in 2019, replacing 4–6 week provisioning with self-service.</li>
 <li>Built Jenkins CI/CD pipelines for a platform that saved developers about 10 hours per feature.</li>
 <li>Maintained 99.99%+ production availability for cloud-native store and Commercial applications.</li>
@@ -311,62 +355,68 @@ Memphis, Tennessee
 <li>Converted manual support scripts into Python, Bash, and Jenkins automation for store support teams.</li>
 <li>Bridged language barriers with vendors and teams serving 700+ stores in Mexico and Brazil.</li>
 </ul>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">
+<span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Pivotal Cloud Foundry</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Jenkins</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">ELK</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Python</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Bash</span>
 </div>
 </article>
 </div>
 
 <!-- Tyler -->
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin: 0 0 16px">
-<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0">Tyler Technologies</h3>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">Remote</span>
+<div style="position: relative; margin-bottom: 16px">
+<span aria-hidden="true" style="position: absolute; left: -40px; top: 6px; width: 16px; height: 16px; border-radius: 4px; background: #0A0E13; border: 2px solid #38BDF8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8">namespace/tyler-technologies</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0">Tyler Technologies</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">Remote · part-time · 2017 — 2025</span></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px">
-<article style="display: flex; flex-wrap: wrap; gap: 20px 32px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="flex: 1 1 200px; max-width: 240px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; display: flex; flex-direction: column; gap: 8px">
-<span style="align-self: flex-start; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 3px 12px">Completed</span>
-<span>May 2024 — Feb 2025</span>
-<span>Part-time</span>
+<article style="position: relative; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px 26px 26px">
+<span aria-hidden="true" style="position: absolute; left: -38px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #0A0E13; border: 2px solid #4B5A69; box-sizing: border-box"></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
+<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0">DevOps Engineer, AWS</h4>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 2px 12px">Completed</span>
 </div>
-<div style="flex: 999 1 480px; min-width: 0">
-<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 12px">DevOps Engineer, AWS</h4>
-<ul style="margin: 0; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; margin: 4px 0 14px">May 2024 — Feb 2025 · Part-time</div>
+<ul style="margin: 0 0 18px; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
 <li>Moved hosted workloads onto AWS to complete Tyler's 2024 Dallas data center exit.</li>
 <li>Migrated on-premises clients to AWS-hosted SaaS during a year of 415 signed client flips.</li>
 <li>Provisioned AWS (EC2, VPC, RDS, S3, IAM, ELB, Auto Scaling) with Terraform for repeatable environments.</li>
 <li>Configured CloudWatch alerts and IAM least-privilege policies for 24/7 public-sector workloads.</li>
 </ul>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">
+<span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">AWS</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Terraform</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">CloudWatch</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">IAM</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">RDS</span>
 </div>
 </article>
-<article style="display: flex; flex-wrap: wrap; gap: 20px 32px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="flex: 1 1 200px; max-width: 240px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; display: flex; flex-direction: column; gap: 8px">
-<span style="align-self: flex-start; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 3px 12px">Completed</span>
-<span>Apr 2017 — Feb 2019</span>
-<span>Part-time</span>
+<article style="position: relative; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px 26px 26px">
+<span aria-hidden="true" style="position: absolute; left: -38px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #0A0E13; border: 2px solid #4B5A69; box-sizing: border-box"></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
+<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0">DevOps Engineer, AWS</h4>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 2px 12px">Completed</span>
 </div>
-<div style="flex: 999 1 480px; min-width: 0">
-<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 12px">DevOps Engineer, AWS</h4>
-<ul style="margin: 0; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; margin: 4px 0 14px">Apr 2017 — Feb 2019 · Part-time</div>
+<ul style="margin: 0 0 18px; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
 <li>Built early AWS hosting for a Tyler SaaS application, ahead of Tyler's 2019 AWS agreement.</li>
 <li>Set up EC2, S3, and VPC environments, plus backups and monitoring for government clients.</li>
 <li>Automated deployments and server configuration with scripts, reducing manual setup for each release.</li>
 </ul>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">
+<span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">EC2</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">S3</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">VPC</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Scripting</span>
 </div>
 </article>
 </div>
 
 <!-- ThyssenKrupp -->
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin: 0 0 16px">
-<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0">ThyssenKrupp Elevator</h3>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">Memphis, Tennessee</span>
+<div style="position: relative; margin-bottom: 16px">
+<span aria-hidden="true" style="position: absolute; left: -40px; top: 6px; width: 16px; height: 16px; border-radius: 4px; background: #0A0E13; border: 2px solid #38BDF8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8">namespace/thyssenkrupp-elevator</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0">ThyssenKrupp Elevator</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">Memphis, Tennessee · 2011 — 2018</span></div>
 </div>
-<article style="display: flex; flex-wrap: wrap; gap: 20px 32px; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="flex: 1 1 200px; max-width: 240px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; display: flex; flex-direction: column; gap: 8px">
-<span style="align-self: flex-start; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 3px 12px">Completed</span>
-<span>Jul 2011 — Sep 2018</span>
+<article style="position: relative; background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 24px 26px 26px">
+<span aria-hidden="true" style="position: absolute; left: -38px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #0A0E13; border: 2px solid #4B5A69; box-sizing: border-box"></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
+<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0">Software Engineer</h4>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; border: 1px solid #2A3644; border-radius: 999px; padding: 2px 12px">Completed</span>
 </div>
-<div style="flex: 999 1 480px; min-width: 0">
-<h4 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 12px">Software Engineer</h4>
-<ul style="margin: 0; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4; margin: 4px 0 14px">Jul 2011 — Sep 2018</div>
+<ul style="margin: 0 0 18px; padding-left: 20px; color: #B5C1CC; font-size: 15px; display: flex; flex-direction: column; gap: 6px">
 <li>Troubleshot TAC-series controller faults by phone for a field force of 3,500+ technicians.</li>
 <li>Added features and fixed defects in embedded C++ controller software, including ASME A17.1 updates.</li>
 <li>Owned build and release for all software across a nearly 1,200-person U.S. manufacturing operation.</li>
@@ -374,59 +424,87 @@ Memphis, Tennessee
 <li>Maintained in-house service tools used by field technicians at 230+ Americas branch locations.</li>
 <li>Prepared MAX controller releases, targeting 180,000 connected units and 50% less downtime.</li>
 </ul>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">
+<span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">C++</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Embedded</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">Build &amp; release</span><span style="border: 1px solid #243140; border-radius: 6px; padding: 2px 8px">ASME A17.1</span>
 </div>
 </article>
+</div>
 </section>
 
 <!-- EDUCATION -->
 <section id="education" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 40px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.06em">## 05 · education</div>
-<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 32px">Foundations.</h2>
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97"><span style="color: var(--accent)">05</span><span>/education</span><span style="flex: 1; height: 1px; background: #1F2A36"></span></div>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 20px 0 32px">Foundations.</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">2017 — 2020</div>
-<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 8px 0 6px">Georgia Institute of Technology</h3>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 9px 18px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4"><span>degree/ms-computer-science</span><span>2017 — 2020</span></div>
+<div style="padding: 20px 22px 24px">
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 0 0 6px">Georgia Institute of Technology</h3>
 <p style="margin: 0; color: #B5C1CC">M.S., Computer Science</p>
-<span style="display: inline-block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8; border: 1px solid rgba(56,189,248,0.35); border-radius: 6px; padding: 3px 10px">Machine Learning specialization</span>
+<span style="display: inline-block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8; border: 1px solid #38BDF8; border-radius: 6px; padding: 3px 10px">Machine Learning specialization</span>
 </div>
-<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; padding: 28px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">2006 — 2011</div>
-<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 8px 0 6px">University of Memphis</h3>
+</div>
+<div style="background: #0F151C; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 9px 18px; border-bottom: 1px solid #1F2A36; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4"><span>degree/bs-computer-engineering</span><span>2006 — 2011</span></div>
+<div style="padding: 20px 22px 24px">
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 0 0 6px">University of Memphis</h3>
 <p style="margin: 0; color: #B5C1CC">B.S., Computer Engineering</p>
-<span style="display: inline-block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8; border: 1px solid rgba(56,189,248,0.35); border-radius: 6px; padding: 3px 10px">Cum Laude</span>
+<span style="display: inline-block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #38BDF8; border: 1px solid #38BDF8; border-radius: 6px; padding: 3px 10px">Cum Laude</span>
+</div>
 </div>
 </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 104px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 104px">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7D8A97"><span style="color: var(--accent)">06</span><span>/contact</span><span style="flex: 1; height: 1px; background: #1F2A36"></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; margin-top: 20px">
 <div style="flex: 1 1 420px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.06em">## 06 · contact</div>
-<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 10px 0 20px">Let's ship something reliable.</h2>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 20px">Let's ship something reliable.</h2>
 <p style="font-size: 17px; color: #B5C1CC; margin: 0 0 28px; max-width: 460px">Open a channel for cloud migrations, Kubernetes platforms, CI/CD and SRE work.</p>
-<a href="mailto:[Email]" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 8px; background: var(--accent); color: #06210F; font-weight: 600; font-size: 15px">Send an email
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 420px">
+<a href="mailto:[Email]" style="display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 18px; border-radius: 10px; border: 1px solid #2A3644; background: #0F151C; color: #E6EDF3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--accent)"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg><span style="font-family: 'JetBrains Mono', monospace; font-size: 14px">[Email]</span></a>
+<a href="tel:[Phone]" style="display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 18px; border-radius: 10px; border: 1px solid #2A3644; background: #0F151C; color: #E6EDF3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--accent)"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span style="font-family: 'JetBrains Mono', monospace; font-size: 14px">[Phone]</span></a>
+<a href="[LinkedIn URL]" style="display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 18px; border-radius: 10px; border: 1px solid #2A3644; background: #0F151C; color: #E6EDF3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--accent)"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg><span style="font-family: 'JetBrains Mono', monospace; font-size: 14px">[LinkedIn URL]</span></a>
+</div>
 </div>
 <div style="flex: 1 1 440px; min-width: 0; background: #0D1218; border: 1px solid #1F2A36; border-radius: 12px; overflow: hidden">
 <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid #1F2A36; background: #111821; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97"><span>contact.yaml</span><span>yaml · utf-8</span></div>
-<div style="padding: 22px 22px 24px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 2; overflow-x: auto">
-<div><span style="color: #7D8A97">1</span>&#160;&#160;<span style="color: #38BDF8">name</span>: Thomas Pledge</div>
-<div><span style="color: #7D8A97">2</span>&#160;&#160;<span style="color: #38BDF8">role</span>: Senior DevOps Engineer</div>
-<div><span style="color: #7D8A97">3</span>&#160;&#160;<span style="color: #38BDF8">location</span>: Memphis, Tennessee</div>
-<div><span style="color: #7D8A97">4</span>&#160;&#160;<span style="color: #38BDF8">phone</span>: <a href="tel:[Phone]" style="color: var(--accent)">[Phone]</a></div>
-<div><span style="color: #7D8A97">5</span>&#160;&#160;<span style="color: #38BDF8">email</span>: <a href="mailto:[Email]" style="color: var(--accent)">[Email]</a></div>
-<div><span style="color: #7D8A97">6</span>&#160;&#160;<span style="color: #38BDF8">linkedin</span>: <a href="[LinkedIn URL]" style="color: var(--accent)">[LinkedIn URL]</a></div>
+<div style="padding: 20px 22px 24px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.9; overflow-x: auto">
+<div><span style="color: var(--accent)">$</span> kubectl apply -f contact.yaml</div>
+<div style="color: #7D8A97; margin-bottom: 8px">---</div>
+<div><span style="color: #38BDF8">name</span>: Thomas Pledge</div>
+<div><span style="color: #38BDF8">role</span>: Senior DevOps Engineer</div>
+<div><span style="color: #38BDF8">location</span>: Memphis, Tennessee</div>
+<div><span style="color: #38BDF8">phone</span>: <span style="color: #FBBF24">[Phone]</span></div>
+<div><span style="color: #38BDF8">email</span>: <span style="color: #FBBF24">[Email]</span></div>
+<div style="margin-bottom: 8px"><span style="color: #38BDF8">linkedin</span>: <span style="color: #FBBF24">[LinkedIn URL]</span></div>
+<div style="color: var(--accent)">contact/thomas-pledge created</div>
+</div>
 </div>
 </div>
 </section>
 
 <!-- FOOTER -->
 <footer style="border-top: 1px solid #1F2A36; background: #0D1218">
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">
-<span>© 2026 Thomas Pledge · Memphis, Tennessee</span>
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7D8A97">
+<span style="display: flex; align-items: center; gap: 10px"><svg width="24" height="24" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 2l14 8v16l-14 8-14-8V10z" fill="#0F151C" style="stroke: var(--accent)" stroke-width="2"></path><text x="18" y="22.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#E6EDF3">TP</text></svg>© 2026 Thomas Pledge · Memphis, Tennessee</span>
 <span><span style="color: var(--accent)">$</span> exit 0</span>
 </div>
 </footer>
 </div>
+<script>
+document.querySelectorAll('.cmd').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var id = btn.getAttribute('data-cmd');
+    document.querySelectorAll('.cmd').forEach(function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    document.querySelectorAll('[data-panel]').forEach(function (p) {
+      p.hidden = p.getAttribute('data-panel') !== id;
+    });
+  });
+});
+</script>
 </body>
 </html>
